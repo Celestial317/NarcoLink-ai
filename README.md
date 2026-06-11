@@ -2,7 +2,7 @@
 
 **Authors:**
 *   Soumya Sourav Das ([@celestial317](https://github.com/celestial317))
-*   Sudhanshu Shekhar ([@s17](https://github.com/s17))
+*   Sudhanshu Shekhar ([@Sudhanshu727](https://github.com/Sudhanshu727))
 *   Devyanshi Bansal ([@DevyanshiBansal](https://github.com/DevyanshiBansal))
 
 > **Built for Shield 1.0 Hackathon**  
